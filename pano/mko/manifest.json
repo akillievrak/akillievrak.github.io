@@ -1,6 +1,6 @@
 {
  "surum": 2,
- "guncelleme": "2026-11-06",
+ "guncelleme": "2026-11-28",
  "paketler": [
   {
    "id": "mko-kasim-oyun-kartlari",
@@ -17,6 +17,24 @@
      "pdf": "pdf/mko-kasim-oyun-kartlari-ve-materyalleri.pdf",
      "sayfa": 16,
      "boyutMB": 6.3
+    }
+   ]
+  },
+  {
+   "id": "mko-aralik-oyun-kartlari",
+   "baslik": "Aralık Oyun Kartları ve Materyalleri (9 sayfa)",
+   "aciklama": "6 oyun kartı, Üç Taş oyun şablonu ve taşları, Mangala oyun alanı, Şekil ve Ritim kâğıtları, Gizli Sayıyı Bul tahmin çizelgesi",
+   "kapak": "kapak/mko-aralik-oyun-kartlari.jpg",
+   "aktif": true,
+   "kademe": "hepsi",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Aralık Oyun Kartları ve Materyalleri (9 sayfa)",
+     "pdf": "pdf/mko-aralik-oyun-kartlari-ve-materyalleri.pdf",
+     "sayfa": 9,
+     "boyutMB": 1.8
     }
    ]
   }
