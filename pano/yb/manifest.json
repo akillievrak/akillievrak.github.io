@@ -1,6 +1,6 @@
 {
  "surum": 2,
- "guncelleme": "2026-11-29",
+ "guncelleme": "2026-11-29-2",
  "paketler": [
   {
    "id": "okul-uygulama-rehberi",
@@ -53,7 +53,8 @@
      "ad": "Temizlik Resimlerim · Etkinlik Seti",
      "pdf": "pdf/okul-oncesi-subat-temizlik-resimlerim.pdf",
      "sayfa": 9,
-     "boyutMB": 1.3
+     "boyutMB": 1.3,
+     "word": "word/okul-oncesi-subat-temizlik-resimlerim-formlar.docx"
     }
    ]
   },
@@ -71,7 +72,8 @@
      "ad": "Dinleyen Kulaklar · Etkinlik Seti",
      "pdf": "pdf/okul-oncesi-mart-dinleyen-kulaklar.pdf",
      "sayfa": 8,
-     "boyutMB": 1.1
+     "boyutMB": 1.1,
+     "word": "word/okul-oncesi-mart-dinleyen-kulaklar-formlar.docx"
     }
    ]
   },
@@ -108,7 +110,8 @@
      "ad": "Hayalimdeki Okul · Etkinlik Seti",
      "pdf": "pdf/okul-oncesi-mayis-hayalimdeki-okul.pdf",
      "sayfa": 7,
-     "boyutMB": 1.1
+     "boyutMB": 1.1,
+     "word": "word/okul-oncesi-mayis-hayalimdeki-okul-formlar.docx"
     }
    ]
   },
