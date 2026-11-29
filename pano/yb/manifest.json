@@ -1,6 +1,6 @@
 {
  "surum": 2,
- "guncelleme": "2026-11-01",
+ "guncelleme": "2026-11-29",
  "paketler": [
   {
    "id": "okul-uygulama-rehberi",
@@ -34,7 +34,8 @@
      "ad": "Sofra Hazırlığı · Etkinlik Seti",
      "pdf": "pdf/okul-oncesi-aralik-sofra-hazirligi.pdf",
      "sayfa": 10,
-     "boyutMB": 1.3
+     "boyutMB": 1.3,
+     "word": "word/okul-oncesi-aralik-sofra-hazirligi-formlar.docx"
     }
    ]
   },
