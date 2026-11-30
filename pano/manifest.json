@@ -795,6 +795,102 @@
      "boyutMB": 0.9
     }
    ]
+  },
+  {
+   "id": "gecici-1.8.2-dz-aralik-okul-oncesi",
+   "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-okul-oncesi.jpg",
+   "aktif": true,
+   "kademe": "okulOncesi",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Bilinmeyen Kelime Kartları",
+     "pdf": "pdf/7-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.5
+    },
+    {
+     "ad": "Etkileşimli Kitap Okuma Günlük Akış Örneği",
+     "pdf": "pdf/10-Okul-Oncesi-Etkilesimli-Kitap-Okuma-Gunluk-Akis-Ornegi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    }
+   ]
+  },
+  {
+   "id": "gecici-1.8.2-dz-aralik-ilkokul",
+   "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ilkokul.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Cümle/Afiş Çalışma Kâğıdı",
+     "pdf": "pdf/1-Ilkokul-Cumle-Afis-Calisma-Kagidi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    }
+   ]
+  },
+  {
+   "id": "gecici-1.8.2-dz-aralik-ortaokul",
+   "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ortaokul.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Şehrimin Dil Hazineleri Çalışma Kâğıdı",
+     "pdf": "pdf/2-Ortaokul-Sehrimin-Dil-Hazineleri-Calisma-Kagidi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    }
+   ]
+  },
+  {
+   "id": "gecici-1.8.2-dz-aralik-lise",
+   "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-lise.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Yapay Zekâda Türkçenin Doğru Kullanımı Tasarım Taslağı",
+     "pdf": "pdf/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-Tasarim-Taslagi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    },
+    {
+     "ad": "Dijital Sözlük Video Senaryo Formu",
+     "pdf": "pdf/4-Lise-Dijital-Sozluk-Video-Senaryo-Formu.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.2
+    },
+    {
+     "ad": "Sosyal Medya Dili Sözlükçesi",
+     "pdf": "pdf/5-Lise-Sosyal-Medya-Dili-Sozlukcesi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.2
+    },
+    {
+     "ad": "En Doğru Dijital İçerik Başvuru ve İçerik Formu",
+     "pdf": "pdf/8-Lise-En-Dogru-Dijital-Icerik-Basvuru-ve-Icerik-Formu.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    }
+   ]
   }
  ]
 }
