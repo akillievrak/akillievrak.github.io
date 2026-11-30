@@ -104,6 +104,60 @@
      "boyutMB": 0.7
     }
    ]
+  },
+  {
+   "id": "3-aralik-dunya-engelliler-gunu-pano-seti",
+   "baslik": "3 Aralık Dünya Engelliler Günü · Pano Seti",
+   "kapak": "kapak/3-aralik-dunya-engelliler-gunu-pano-seti.jpg",
+   "aktif": true,
+   "kademe": "hepsi",
+   "ay": "aralik",
+   "sira": 0,
+   "dosyalar": [
+    {
+     "ad": "Pano Seti (başlık, afişler, bilgi kartı)",
+     "pdf": "pdf/3-aralik-dunya-engelliler-gunu-pano-seti.pdf",
+     "sayfa": 11,
+     "boyutMB": 4.4
+    },
+    {
+     "ad": "Harf Harf Pano Başlığı (26 A4)",
+     "pdf": "pdf/3-aralik-harf-harf-pano-basligi.pdf",
+     "sayfa": 26,
+     "boyutMB": 3.1
+    },
+    {
+     "ad": "Pano Süsleri: Kalp Zinciri, Bayrak, Köşe",
+     "pdf": "pdf/3-aralik-pano-susleri-kalp-zinciri-bayrak-kose.pdf",
+     "sayfa": 6,
+     "boyutMB": 1.3
+    }
+   ]
+  },
+  {
+   "id": "3-aralik-dunya-engelliler-gunu-etkinlik-seti",
+   "baslik": "3 Aralık Dünya Engelliler Günü · Etkinlik Seti",
+   "kapak": "kapak/3-aralik-dunya-engelliler-gunu-etkinlik-seti.jpg",
+   "aktif": true,
+   "kademe": "hepsi",
+   "ay": "aralik",
+   "sira": 0,
+   "dosyalar": [
+    {
+     "ad": "Etkinlik Seti",
+     "pdf": "pdf/3-aralik-dunya-engelliler-gunu-etkinlik-seti.pdf",
+     "sayfa": 5,
+     "boyutMB": 1.1,
+     "word": "word/3-aralik-dunya-engelliler-gunu-etkinlik-seti.docx"
+    },
+    {
+     "ad": "Empati İstasyonları ve Rozet",
+     "pdf": "pdf/3-aralik-empati-istasyonlari-ve-rozet.pdf",
+     "sayfa": 6,
+     "boyutMB": 3.5,
+     "word": "word/3-aralik-empati-istasyonlari.docx"
+    }
+   ]
   }
  ]
 }
