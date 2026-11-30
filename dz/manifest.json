@@ -1,0 +1,262 @@
+{
+  "surum": 1,
+  "proje": "dz",
+  "guncelleme": "2026-11-30T12:00:33Z",
+  "gruplar": [
+    {
+      "id": "aralik-hikaye-seti",
+      "baslik": "Hikâye Yarışması Okul İçi Seti",
+      "altYazi": "İl şartnamesi gönderilirse o esas alınır",
+      "ay": "aralik",
+      "kademeler": [
+        "ilkokul",
+        "ortaokul"
+      ],
+      "dosyalar": [
+        {
+          "ad": "Okul İçi Yarışma Şartnamesi",
+          "word": {
+            "yol": "aralik/Sozden-Gonule-Kopruler-Kur-1-Okul-Ici-Yarisma-Sartnamesi.docx",
+            "md5": "a429b4d89e3763cb425b1261ac251793",
+            "boyut": 39369
+          }
+        },
+        {
+          "ad": "EK-1 Katılım Formu",
+          "word": {
+            "yol": "aralik/Sozden-Gonule-Kopruler-Kur-2-EK-1-Katilim-Formu.docx",
+            "md5": "c3e72cba14146784a128866e0a1f377f",
+            "boyut": 37487
+          }
+        },
+        {
+          "ad": "EK-2 Veli İzin Belgesi",
+          "word": {
+            "yol": "aralik/Sozden-Gonule-Kopruler-Kur-3-EK-2-Veli-Izin-Belgesi.docx",
+            "md5": "b2012e27c705d71fbceeb3a55d7ded8a",
+            "boyut": 37269
+          }
+        },
+        {
+          "ad": "EK-3 Değerlendirme Çizelgesi",
+          "word": {
+            "yol": "aralik/Sozden-Gonule-Kopruler-Kur-4-EK-3-Degerlendirme-Cizelgesi.docx",
+            "md5": "6413934c8ee949590c50352ccf7a2c45",
+            "boyut": 37867
+          }
+        },
+        {
+          "ad": "EK-4 Sonuç Tutanağı",
+          "word": {
+            "yol": "aralik/Sozden-Gonule-Kopruler-Kur-5-EK-4-Sonuc-Tutanagi.docx",
+            "md5": "c61c1c565efd7eeaa198ca848d3eec0a",
+            "boyut": 37748
+          }
+        },
+        {
+          "ad": "Hikâye Yazım Kâğıdı",
+          "word": {
+            "yol": "aralik/Sozden-Gonule-Kopruler-Kur-6-Hikaye-Yazim-Kagidi.docx",
+            "md5": "31e73e7e3cd2ab84a9f9f64540994a21",
+            "boyut": 37105
+          }
+        }
+      ]
+    },
+    {
+      "id": "aralik-secim-tutanagi",
+      "baslik": "En İyi Cümle/Afiş Seçim Tutanağı",
+      "ay": "aralik",
+      "kademeler": [
+        "ilkokul",
+        "ortaokul"
+      ],
+      "dosyalar": [
+        {
+          "ad": "En İyi Cümle/Afiş Seçim Tutanağı",
+          "word": {
+            "yol": "aralik/En-Iyi-Cumle-Afis-Secim-Tutanagi.docx",
+            "md5": "787d7ee9a6594a7372808478fd297b8e",
+            "boyut": 37827
+          }
+        }
+      ]
+    },
+    {
+      "id": "aralik-ilkokul-materyal",
+      "baslik": "Aralık Etkinlik Materyali – Cümle/Afiş Çalışma Kâğıdı",
+      "ay": "aralik",
+      "kademeler": [
+        "ilkokul"
+      ],
+      "dosyalar": [
+        {
+          "ad": "Cümle/Afiş Çalışma Kâğıdı",
+          "word": {
+            "yol": "aralik/1-Ilkokul-Cumle-Afis-Calisma-Kagidi.docx",
+            "md5": "c871aaaaf844d96b7ff40e75f374a77c",
+            "boyut": 37470
+          },
+          "pdf": {
+            "yol": "aralik/1-Ilkokul-Cumle-Afis-Calisma-Kagidi.pdf",
+            "md5": "14acde0b85f584642ec2ce43840aa172",
+            "boyut": 298123
+          }
+        }
+      ]
+    },
+    {
+      "id": "aralik-ortaokul-materyal",
+      "baslik": "Aralık Etkinlik Materyali – Şehrimin Dil Hazineleri Çalışma Kâğıdı",
+      "ay": "aralik",
+      "kademeler": [
+        "ortaokul"
+      ],
+      "dosyalar": [
+        {
+          "ad": "Şehrimin Dil Hazineleri Çalışma Kâğıdı",
+          "word": {
+            "yol": "aralik/2-Ortaokul-Sehrimin-Dil-Hazineleri-Calisma-Kagidi.docx",
+            "md5": "4b9bdf6e56575365c018e31450b28d0e",
+            "boyut": 37585
+          },
+          "pdf": {
+            "yol": "aralik/2-Ortaokul-Sehrimin-Dil-Hazineleri-Calisma-Kagidi.pdf",
+            "md5": "3218055b117a8eb593d6b37a2b49bdc3",
+            "boyut": 331505
+          }
+        }
+      ]
+    },
+    {
+      "id": "aralik-lise-materyal",
+      "baslik": "Aralık Etkinlik Materyalleri",
+      "ay": "aralik",
+      "kademeler": [
+        "lise"
+      ],
+      "dosyalar": [
+        {
+          "ad": "Yapay Zekâda Türkçenin Doğru Kullanımı Tasarım Taslağı",
+          "word": {
+            "yol": "aralik/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-Tasarim-Taslagi.docx",
+            "md5": "4e5a1ac52d713aae7bf9e57d014aeb17",
+            "boyut": 37663
+          },
+          "pdf": {
+            "yol": "aralik/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-Tasarim-Taslagi.pdf",
+            "md5": "559116af4bb03bb92560041a9b2df5ef",
+            "boyut": 270758
+          }
+        },
+        {
+          "ad": "Dijital Sözlük Video Senaryo Formu",
+          "word": {
+            "yol": "aralik/4-Lise-Dijital-Sozluk-Video-Senaryo-Formu.docx",
+            "md5": "7eb2889491c2ee87ca0cd29fe20cf02b",
+            "boyut": 37604
+          },
+          "pdf": {
+            "yol": "aralik/4-Lise-Dijital-Sozluk-Video-Senaryo-Formu.pdf",
+            "md5": "a7016de40db3d40c212911bdb8ccecbc",
+            "boyut": 228687
+          }
+        },
+        {
+          "ad": "Sosyal Medya Dili Sözlükçesi",
+          "word": {
+            "yol": "aralik/5-Lise-Sosyal-Medya-Dili-Sozlukcesi.docx",
+            "md5": "f1e24a81b7665362ac29459230c92397",
+            "boyut": 37566
+          },
+          "pdf": {
+            "yol": "aralik/5-Lise-Sosyal-Medya-Dili-Sozlukcesi.pdf",
+            "md5": "ccb1486494cd72370a1b7fa99d64ec55",
+            "boyut": 211399
+          }
+        },
+        {
+          "ad": "En Doğru Dijital İçerik Başvuru ve İçerik Formu",
+          "word": {
+            "yol": "aralik/8-Lise-En-Dogru-Dijital-Icerik-Basvuru-ve-Icerik-Formu.docx",
+            "md5": "961ae77d4878dddab423fed59baf96ff",
+            "boyut": 37935
+          },
+          "pdf": {
+            "yol": "aralik/8-Lise-En-Dogru-Dijital-Icerik-Basvuru-ve-Icerik-Formu.pdf",
+            "md5": "6c3d64b1c7cf2956be3f3add6dcbab4b",
+            "boyut": 335881
+          }
+        },
+        {
+          "ad": "En Doğru Dijital İçerik Okul Ön Değerlendirme Tutanağı",
+          "word": {
+            "yol": "aralik/9-Lise-En-Dogru-Dijital-Icerik-Okul-On-Degerlendirme-Tutanagi.docx",
+            "md5": "61e0a49a74474e795c67e851f5e7afc5",
+            "boyut": 38014
+          }
+        },
+        {
+          "ad": "En Doğru Dijital İçerik Eser Değerlendirme Formu",
+          "word": {
+            "yol": "aralik/12-Lise-En-Dogru-Dijital-Icerik-Eser-Degerlendirme-Formu.docx",
+            "md5": "1526204e5ec0f59431d582e51f422951",
+            "boyut": 38110
+          }
+        }
+      ]
+    },
+    {
+      "id": "aralik-okuloncesi-materyal",
+      "baslik": "Aralık Etkinlik Materyalleri",
+      "ay": "aralik",
+      "kademeler": [
+        "okulOncesi"
+      ],
+      "dosyalar": [
+        {
+          "ad": "Uzman Davet Yazısı",
+          "word": {
+            "yol": "aralik/6-Okul-Oncesi-Uzman-Davet-Yazisi.docx",
+            "md5": "caba7cc3743e438db2b1fc256e087880",
+            "boyut": 37430
+          }
+        },
+        {
+          "ad": "Bilinmeyen Kelime Kartları",
+          "word": {
+            "yol": "aralik/7-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari.docx",
+            "md5": "30ae90237121d441d7c79e4134f7abf8",
+            "boyut": 37136
+          },
+          "pdf": {
+            "yol": "aralik/7-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari.pdf",
+            "md5": "f759510d56879ed368a2cbbdfe9e2885",
+            "boyut": 451859
+          }
+        },
+        {
+          "ad": "Etkileşimli Kitap Okuma Günlük Akış Örneği",
+          "word": {
+            "yol": "aralik/10-Okul-Oncesi-Etkilesimli-Kitap-Okuma-Gunluk-Akis-Ornegi.docx",
+            "md5": "986cefd83c259e677a431e3dfa2bd92d",
+            "boyut": 38102
+          },
+          "pdf": {
+            "yol": "aralik/10-Okul-Oncesi-Etkilesimli-Kitap-Okuma-Gunluk-Akis-Ornegi.pdf",
+            "md5": "8cfd8edf9ad4ad5f873b975a86c02130",
+            "boyut": 335042
+          }
+        },
+        {
+          "ad": "Uzman ile Etkinlik Tutanağı",
+          "word": {
+            "yol": "aralik/11-Okul-Oncesi-Uzman-ile-Etkinlik-Tutanagi.docx",
+            "md5": "720030a43b20ca51939d9e8cee1e6a72",
+            "boyut": 37678
+          }
+        }
+      ]
+    }
+  ]
+}

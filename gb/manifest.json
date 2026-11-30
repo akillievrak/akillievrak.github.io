@@ -1,0 +1,258 @@
+{
+  "surum": 1,
+  "proje": "gb",
+  "guncelleme": "2026-11-30T12:00:33Z",
+  "gruplar": [
+    {
+      "id": "genel",
+      "baslik": "Genel Evraklar",
+      "dosyalar": [
+        {
+          "ad": "EK-1 Veli İzin Belgesi",
+          "word": {
+            "yol": "genel/Guclu-Baglar-EK-1-Veli-Izin-Belgesi.docx",
+            "md5": "5d9b8e81eaf58ffcb9a2cf156ed03e51",
+            "boyut": 37009
+          }
+        },
+        {
+          "ad": "EK-2 ve EK-4 Tema ve Modül Tablosu",
+          "word": {
+            "yol": "genel/Guclu-Baglar-EK-2-ve-EK-4-Tema-ve-Modul-Tablosu.docx",
+            "md5": "1e5008dc27cf3de6a27ae0e58ca88230",
+            "boyut": 38268
+          }
+        },
+        {
+          "ad": "EK-5 Aylık Faaliyet Raporu",
+          "word": {
+            "yol": "genel/Guclu-Baglar-EK-5-Aylik-Faaliyet-Raporu.docx",
+            "md5": "65f874a36ca0c8e474793bdd0e76eb46",
+            "boyut": 38028
+          }
+        },
+        {
+          "ad": "EK-7 Davranış Panosu Başlık ve Yapım Tutanağı",
+          "word": {
+            "yol": "genel/Guclu-Baglar-EK-7-Davranis-Panosu-Baslik-ve-Yapim-Tutanagi.docx",
+            "md5": "3cfc725a67abebeb023eb293b0eafe0b",
+            "boyut": 39085
+          }
+        },
+        {
+          "ad": "Okul Proje Ekibi Kuruluş Tutanağı",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Okul-Proje-Ekibi-Kurulus-Tutanagi.docx",
+            "md5": "6160c9ec34c5417f7f857df9c297b5d3",
+            "boyut": 39143
+          }
+        },
+        {
+          "ad": "Okul Yıllık Eylem Planı Örnek",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Okul-Yillik-Eylem-Plani-Ornek.docx",
+            "md5": "e64930c99414dbae569640194a90dcef",
+            "boyut": 39000
+          }
+        },
+        {
+          "ad": "Okul Yıllık Eylem Planı Boş",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Okul-Yillik-Eylem-Plani-Bos.docx",
+            "md5": "5ea435ff8a0882e3d7677c7cbda9b893",
+            "boyut": 38334
+          }
+        },
+        {
+          "ad": "Aylık Faaliyet Planı",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Aylik-Faaliyet-Plani.docx",
+            "md5": "f9924bbb36d40db095381237b1c3987f",
+            "boyut": 37950
+          }
+        },
+        {
+          "ad": "Veli Katılım Çizelgesi",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Veli-Katilim-Cizelgesi.docx",
+            "md5": "e43dc7c34d3a8283c07819cbd217b26f",
+            "boyut": 37949
+          }
+        },
+        {
+          "ad": "Veli Geri Bildirim Formu",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Veli-Geri-Bildirim-Formu.docx",
+            "md5": "174b9fb14b76c56f23f20ddf544cd61a",
+            "boyut": 37753
+          }
+        },
+        {
+          "ad": "Aile Dijital Denge Sözleşmesi",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Aile-Dijital-Denge-Sozlesmesi.docx",
+            "md5": "524381aeca9239fe844b5f950aeefb5a",
+            "boyut": 37803
+          }
+        },
+        {
+          "ad": "Veli Teşekkür Belgesi",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Veli-Tesekkur-Belgesi.docx",
+            "md5": "b0fc3e8cd6626dae4c49c9e5b6188193",
+            "boyut": 37114
+          }
+        },
+        {
+          "ad": "Veli Katılım Belgesi",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Veli-Katilim-Belgesi.docx",
+            "md5": "c7002a2f49b72be989346e7fc40c6fd1",
+            "boyut": 37082
+          }
+        },
+        {
+          "ad": "Görsel ve Paylaşım Kontrol Listesi",
+          "word": {
+            "yol": "genel/Guclu-Baglar-Gorsel-ve-Paylasim-Kontrol-Listesi.docx",
+            "md5": "b147733d978db40a546c04d3f661fe9b",
+            "boyut": 37726
+          }
+        },
+        {
+          "ad": "Aile Pasaportu",
+          "pdf": {
+            "yol": "genel/Guclu-Baglar-Aile-Pasaportu.pdf",
+            "md5": "de53d356d5d621fe8d470c0e062fcb8f",
+            "boyut": 988271
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasim",
+      "baslik": "Kasım Etkinlik Kiti – Sevgi Dilimiz",
+      "altYazi": "Örnek etkinlik; okulun seçtiği temaya göre uyarlanabilir",
+      "dosyalar": [
+        {
+          "ad": "Etkinlik Planı – Sevgi Dilimiz",
+          "word": {
+            "yol": "kasim/Kasim-1-Etkinlik-Plani-Sevgi-Dilimiz.docx",
+            "md5": "e5d51ec15f0a679fb7d1e1ee4791dd0f",
+            "boyut": 38345
+          }
+        },
+        {
+          "ad": "Veli Bilgilendirme Notu",
+          "word": {
+            "yol": "kasim/Kasim-2-Veli-Bilgilendirme-Notu.docx",
+            "md5": "8146cbcae8694b327a77faccb2e51c44",
+            "boyut": 37112
+          }
+        },
+        {
+          "ad": "EK-5 Örnek Rapor",
+          "word": {
+            "yol": "kasim/Kasim-3-EK-5-Ornek-Rapor.docx",
+            "md5": "17dc390eac0ea6fbd81f4c48ceb07d19",
+            "boyut": 37761
+          }
+        },
+        {
+          "ad": "Sevgi Dili ve Aile Cevap Kartları",
+          "pdf": {
+            "yol": "kasim/Kasim-4-Sevgi-Dili-ve-Aile-Cevap-Kartlari.pdf",
+            "md5": "c0d5df0817223750752a03bb8ca97c4b",
+            "boyut": 345176
+          }
+        }
+      ]
+    },
+    {
+      "id": "aralik",
+      "baslik": "Aralık Etkinlik Kiti – Ekran Dinleniyor, Aile Konuşuyor",
+      "altYazi": "Örnek etkinlik; okulun seçtiği temaya göre uyarlanabilir",
+      "dosyalar": [
+        {
+          "ad": "Etkinlik Planı – Ekran Dinleniyor, Aile Konuşuyor",
+          "word": {
+            "yol": "aralik/Aralik-1-Etkinlik-Plani-Ekran-Dinleniyor-Aile-Konusuyor.docx",
+            "md5": "c2a27dd8d46be89860587ce6bcc1c8e9",
+            "boyut": 38710
+          }
+        },
+        {
+          "ad": "Veli Davet Mektubu",
+          "word": {
+            "yol": "aralik/Aralik-2-Veli-Davet-Mektubu.docx",
+            "md5": "8bcf87a3f9822f005e056c07cd24f79c",
+            "boyut": 37648
+          }
+        },
+        {
+          "ad": "EK-5 Örnek Rapor",
+          "word": {
+            "yol": "aralik/Aralik-3-EK-5-Ornek-Rapor.docx",
+            "md5": "809bb7464ba9c4ee8c115334ac3d7087",
+            "boyut": 37881
+          }
+        },
+        {
+          "ad": "Kutu Etiketi ve 7 Günlük Takip Kartı",
+          "pdf": {
+            "yol": "aralik/Aralik-4-Kutu-Etiketi-ve-7-Gunluk-Takip-Karti.pdf",
+            "md5": "4b63921d14666223e0dd0659b328ccf3",
+            "boyut": 708689
+          }
+        },
+        {
+          "ad": "Aile İçi Dijital Denge Sözleşmesi",
+          "word": {
+            "yol": "aralik/Aralik-5-Aile-Ici-Dijital-Denge-Sozlesmesi.docx",
+            "md5": "524381aeca9239fe844b5f950aeefb5a",
+            "boyut": 37803
+          }
+        }
+      ]
+    },
+    {
+      "id": "ocak",
+      "baslik": "Ocak Etkinlik Kiti – Kaygıyı Birlikte Yönetiyoruz",
+      "altYazi": "Örnek etkinlik; okulun seçtiği temaya göre uyarlanabilir",
+      "dosyalar": [
+        {
+          "ad": "Etkinlik Planı – Kaygıyı Birlikte Yönetiyoruz",
+          "word": {
+            "yol": "ocak/Ocak-1-Etkinlik-Plani-Kaygiyi-Birlikte-Yonetiyoruz.docx",
+            "md5": "f8713ff8df809ef3c8e8ca914560bbc8",
+            "boyut": 38621
+          }
+        },
+        {
+          "ad": "Veli Davet Mektubu",
+          "word": {
+            "yol": "ocak/Ocak-2-Veli-Davet-Mektubu.docx",
+            "md5": "a69c747f7c7a0e9449fc945d3a825352",
+            "boyut": 37552
+          }
+        },
+        {
+          "ad": "EK-5 Örnek Rapor",
+          "word": {
+            "yol": "ocak/Ocak-3-EK-5-Ornek-Rapor.docx",
+            "md5": "4b647beb7ad236616fa7b98057e92628",
+            "boyut": 37790
+          }
+        },
+        {
+          "ad": "Sakin Kalma ve Aile Destek Kartları",
+          "pdf": {
+            "yol": "ocak/Ocak-4-Sakin-Kalma-ve-Aile-Destek-Kartlari.pdf",
+            "md5": "92edbf1b5d36d6bfa59d600df118e65b",
+            "boyut": 731047
+          }
+        }
+      ]
+    }
+  ]
+}
