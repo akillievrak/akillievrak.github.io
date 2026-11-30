@@ -799,7 +799,7 @@
   {
    "id": "gecici-1.8.2-dz-aralik-okul-oncesi",
    "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
-   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında.",
    "kapak": "kapak/gecici-1.8.2-dz-aralik-okul-oncesi.jpg",
    "aktif": true,
    "kademe": "okulOncesi",
@@ -823,7 +823,7 @@
   {
    "id": "gecici-1.8.2-dz-aralik-ilkokul",
    "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
-   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında.",
    "kapak": "kapak/gecici-1.8.2-dz-aralik-ilkokul.jpg",
    "aktif": true,
    "kademe": "ilkokul",
@@ -841,7 +841,7 @@
   {
    "id": "gecici-1.8.2-dz-aralik-ortaokul",
    "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
-   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında.",
    "kapak": "kapak/gecici-1.8.2-dz-aralik-ortaokul.jpg",
    "aktif": true,
    "kademe": "ortaokul",
@@ -859,7 +859,7 @@
   {
    "id": "gecici-1.8.2-dz-aralik-lise",
    "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
-   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında. (gecici-1.8.2)",
+   "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında.",
    "kapak": "kapak/gecici-1.8.2-dz-aralik-lise.jpg",
    "aktif": true,
    "kademe": "lise",
