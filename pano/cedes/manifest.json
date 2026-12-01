@@ -299,6 +299,198 @@
    ]
   },
   {
+   "id": "aralik-ilkokul",
+   "baslik": "Okul Öncesi ve İlkokul · ÇEDES Aralık Etkinlikleri",
+   "aciklama": "Aralık 2026 Eğitici Kılavuzu (Duyarlılık, Adalet, Özgürlük, Dürüstlük) etkinlikleri için basılı materyaller: öğretmen sayfası, her haftanın başında o haftanın uygulama rehberi, afişler, kartlar ve şablonlar. Kılavuzun resimli sayfaları (s. 24-26, 28, 34, 48) ilgili haftaya eklenmiştir. Pakette ayrıca Aralık aylık çalışma planı ve veli izin belgesi (Word) vardır.",
+   "kapak": "kapak/aralik-ilkokul.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 1,
+   "nasil": [
+    "Etkinlikler kılavuzda anlatılmıştır; bu set, etkinliklerde kullanılacak basılı materyalleri bir araya getirir. Her haftanın materyallerinden önce o haftanın uygulama rehberi gelir: hazırlık, adımlar, değerlendirme. Kılavuzun resimli sayfaları (s. 24-26, 28, 34, 48) olduğu gibi ilgili haftaya eklenmiştir. Renkli, A4 basılır; kartları kesik çizgiden kesin, tahtada kullanılacak kartları kartona yapıştırmak dayanıklılığı artırır.",
+    "1. hafta (30 Kasım – 4 Aralık) · Duyarlılık · Kudüs Bizim Kalbimiz: Duyarlı Kalp afişi, yıldız kartları.",
+    "2. hafta (7–11 Aralık) · Adalet · Adalet ile Gelen Mutluluk: Hikâyemi Çiziyorum sayfası.",
+    "3. hafta (14–18 Aralık) · Özgürlük · Özgürlük Trafik Işıkları: 3 renk kartı, 7 durum kartı, kapanış cümlesi afişi.",
+    "4. hafta (21–25 Aralık) · Dürüstlük · Dürüstlük Kartları: Zıpla ya da Bekle listesi, tik / çarpı sembolleri, 8 örnek olay kartı.",
+    "5. hafta (28 Aralık – 1 Ocak) · Dürüstlük · Doğruysa Alkışla: DOĞRULUK kelime kartı, 6 cümle kartı.",
+    "Aile katılımlı etkinlikler hazırlanırken aile bireylerinin (vefat, anne-baba ayrı, engellilik vb.) özel durumları dikkate alınmalıdır (kılavuz s. 8). Kılavuzda bulunmayan farklı bir etkinlik için il ya da ilçe ÇEDES koordinasyon kurulundan onay alınır.",
+    "Yıldız kartları, Hikâyemi Çiziyorum sayfası, renk kartlarının tasarımı, sembol ve örnek olay kartlarının görselleri kılavuzda hazır verilmemiştir; öneri niteliğindedir. Kart metinleri kılavuzdan aynen alınmıştır."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Aralık Etkinlik Materyalleri (Okul Öncesi ve İlkokul)",
+     "pdf": "pdf/ilkokul-etkinlik-materyalleri-aralik.pdf",
+     "sayfa": 25,
+     "boyutMB": 10.0,
+     "word": "word/ilkokul-formlar-aralik.docx"
+    },
+    {
+     "ad": "Aralık Aylık Çalışma Planı (Word)",
+     "pdf": "word/ilkokul-aylik-calisma-plani-aralik.docx",
+     "sayfa": 4,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "Veli İzin Belgesi (Word)",
+     "pdf": "word/ilkokul-veli-izin-aralik.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ayet-hadis-ilkokul-aralik",
+   "baslik": "Okul Öncesi ve İlkokul · ÇEDES Aralık Ayet ve Hadis Afişleri",
+   "aciklama": "Her hafta için iki afiş (10 afiş): Mesajını Güçlendir (ayet ve hadis) ile Özlü Söz ve Esmâ-i Hüsnâ; Duyarlılık, Adalet, Özgürlük, Dürüstlük. Kılavuzun “Mesajını Güçlendir” bölümlerinden, kaynak gösterimleriyle.",
+   "kapak": "kapak/ayet-hadis-ilkokul-aralik.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 2,
+   "nasil": [
+    "Her hafta için iki afiş vardır (10 afiş). O haftanın afişlerini değerler panosuna ya da sınıf panosuna asın.",
+    "Afişlerdeki ayet mealleri, hadisler, Esmâ-i Hüsnâ ve özlü sözler, Din Öğretimi Genel Müdürlüğünün ÇEDES Eğitici Kılavuzu (Aralık 2026, İlkokul) “Mesajını Güçlendir” bölümlerinden kaynak gösterimleriyle birlikte aynen alınmıştır; her afişin altında kılavuzun sayfa numarası yazılıdır.",
+    "Renkli basılması önerilir; A3'e büyütülebilir."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Ayet ve Hadis Afişleri (Okul Öncesi ve İlkokul, Aralık)",
+     "pdf": "pdf/ilkokul-ayet-hadis-aralik.pdf",
+     "sayfa": 10,
+     "boyutMB": 1.5
+    }
+   ]
+  },
+  {
+   "id": "aralik-ortaokul",
+   "baslik": "Ortaokul · ÇEDES Aralık Etkinlikleri",
+   "aciklama": "Aralık 2026 Eğitici Kılavuzu (Ortaokul; Duyarlılık, Adalet, Özgürlük, Dürüstlük) etkinlikleri ve “Değerler Evimizde” çalışmaları için basılı materyaller: öğretmen sayfası, her haftanın başında o haftanın uygulama rehberi, sözleşme, formlar, çizelgeler, afişler ve kartlar. Pakette ayrıca Aralık aylık çalışma planı ve veli izin belgesi (Word) vardır.",
+   "kapak": "kapak/aralik-ortaokul.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 1,
+   "nasil": [
+    "Etkinlikler kılavuzda anlatılmıştır; bu set, etkinliklerde ve “Değerler Evimizde” çalışmalarında kullanılacak basılı materyalleri bir araya getirir. Her haftanın materyallerinden önce o haftanın uygulama rehberi gelir: hazırlık, adımlar, değerlendirme. Renkli, A4 basılır; siyah-beyaz baskı için formlar ayrıca Word dosyasındadır.",
+    "1. hafta (30 Kasım – 4 Aralık) · Duyarlılık · Adım Adım Empati: Mahallede Erişilebilirlik ve Duyarlılık Yürüyüşü: ciddiyet sözleşmesi, gözlem formu, afet çantası listesi.",
+    "2. hafta (7–11 Aralık) · Adalet · Adaletin İzinde: Adliye Gezisi: duruşma not çizelgesi, adalet terazisi kartları.",
+    "3. hafta (14–18 Aralık) · Özgürlük · Özgürlüğün İzinde: Millî Teknolojiyle Geleceğe: sergi afişi, gözlem not kâğıdı, yerli ürün tablosu.",
+    "4. hafta (21–25 Aralık) · Dürüstlük · Dürüstlük Bakkalı: bakkal afişi, fiyat etiketleri, sticker çizelgesi.",
+    "5. hafta (28 Aralık – 1 Ocak) · Dürüstlük · Dürüstlüğün Kadrajı: Tek Cümlede Doğruluk: fotoblok çerçeve, soru ve görev kartları, Dürüstlük Aynası.",
+    "Aile katılımlı etkinlikler hazırlanırken aile bireylerinin (vefat, anne-baba ayrı, engellilik vb.) özel durumları dikkate alınmalıdır. Okul dışında yapılacak etkinlikler için genel veli izin belgeleri haricinde etkinliğe özel veli izin belgeleri alınması gerekir (yürüyüş, adliye gezisi, sergi, bakkal standı; kılavuz s. 8-9).",
+    "Kılavuz bu materyallerin adını verir ama şablonunu vermez (gözlem formu, not çizelgesi, sergi kâğıdı, çerçeve vb.); şablonlar öneri niteliğindedir. Sorular ve maddeler kılavuzdan alınmıştır."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Aralık Etkinlik Materyalleri (Ortaokul)",
+     "pdf": "pdf/ortaokul-etkinlik-materyalleri-aralik.pdf",
+     "sayfa": 20,
+     "boyutMB": 6.3,
+     "word": "word/ortaokul-formlar-aralik.docx"
+    },
+    {
+     "ad": "Aralık Aylık Çalışma Planı (Word)",
+     "pdf": "word/ortaokul-aylik-calisma-plani-aralik.docx",
+     "sayfa": 4,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "Veli İzin Belgesi (Word)",
+     "pdf": "word/ortaokul-veli-izin-aralik.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ayet-hadis-ortaokul-aralik",
+   "baslik": "Ortaokul · ÇEDES Aralık Ayet ve Hadis Afişleri",
+   "aciklama": "Her hafta için iki afiş (10 afiş): Mesajını Güçlendir (ayet ve hadis) ile Özlü Söz ve Esmâ-i Hüsnâ; Duyarlılık, Adalet, Özgürlük, Dürüstlük. Kılavuzun “Mesajını Güçlendir” bölümlerinden, kaynak gösterimleriyle.",
+   "kapak": "kapak/ayet-hadis-ortaokul-aralik.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 2,
+   "nasil": [
+    "Her hafta için iki afiş vardır (10 afiş). O haftanın afişlerini değerler panosuna ya da sınıf panosuna asın.",
+    "Afişlerdeki ayet mealleri, hadisler, Esmâ-i Hüsnâ ve özlü sözler, Din Öğretimi Genel Müdürlüğünün ÇEDES Eğitici Kılavuzu (Aralık 2026, Ortaokul) “Mesajını Güçlendir” bölümlerinden kaynak gösterimleriyle birlikte aynen alınmıştır; her afişin altında kılavuzun sayfa numarası yazılıdır.",
+    "Renkli basılması önerilir; A3'e büyütülebilir."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Ayet ve Hadis Afişleri (Ortaokul, Aralık)",
+     "pdf": "pdf/ortaokul-ayet-hadis-aralik.pdf",
+     "sayfa": 10,
+     "boyutMB": 1.5
+    }
+   ]
+  },
+  {
+   "id": "aralik-lise",
+   "baslik": "Lise · ÇEDES Aralık Etkinlikleri",
+   "aciklama": "Aralık 2026 Eğitici Kılavuzu (Lise; Duyarlılık, Adalet, Özgürlük, Dürüstlük) haftalık uygulama etkinlikleri ve Haftalık Meydan Okuma görevleri için basılı materyaller: öğretmen sayfası, her haftanın başında o haftanın uygulama rehberi, kartlar, formlar, çizelgeler ve afişler. Pakette ayrıca Aralık aylık çalışma planı ve veli izin belgesi (Word) vardır.",
+   "kapak": "kapak/aralik-lise.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 1,
+   "nasil": [
+    "Etkinlikler kılavuzda anlatılmıştır; bu set, haftalık uygulama etkinliklerinde ve Haftalık Meydan Okuma görevlerinde kullanılacak basılı materyalleri bir araya getirir. Her haftanın materyallerinden önce o haftanın uygulama rehberi gelir: hazırlık, adımlar, değerlendirme. Renkli, A4 basılır; siyah-beyaz baskı için formlar ayrıca Word dosyasındadır.",
+    "1. hafta (30 Kasım – 4 Aralık) · Duyarlılık · Empati Parkuru: istasyon kartları, görsel iletişim kartları, Engel Avcıları formu, meydan okuma afişi.",
+    "2. hafta (7–11 Aralık) · Adalet · Adaletin Kalbine Yolculuk – Mahkeme Gezisi: duruşma not çizelgesi, meydan okuma afişi.",
+    "3. hafta (14–18 Aralık) · Özgürlük · Özgürlük Uçurtması: halka soruları afişi, meydan okuma afişi.",
+    "4. hafta (21–25 Aralık) · Dürüstlük · Dürüstlük Manavı: manav afişi, fiyat etiketleri, kasa etiketi, meydan okuma afişi.",
+    "5. hafta (28 Aralık – 1 Ocak) · Dürüstlük · “Dürüstlük Sözü” İmza Kampanyası: taahhüt afişi, imza föyü, anonim not kâğıtları, meydan okuma afişi.",
+    "Aile katılımlı etkinlikler hazırlanırken aile bireylerinin (vefat, anne-baba ayrı, engellilik vb.) özel durumları dikkate alınmalıdır. Okul dışında yapılacak etkinlikler için genel veli izin belgeleri haricinde etkinliğe özel veli izin belgeleri alınması gerekir (mahkeme gezisi, cami avlusu, gençlik merkezi; kılavuz s. 8-9).",
+    "Kılavuz istasyon kartları, görsel iletişim kartları, imza föyü gibi materyallerin adını verir ama şablonunu vermez; şablonlar öneri niteliğindedir. Metinler, sorular ve etiketler kılavuzdan alınmıştır."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Aralık Etkinlik Materyalleri (Lise)",
+     "pdf": "pdf/lise-etkinlik-materyalleri-aralik.pdf",
+     "sayfa": 21,
+     "boyutMB": 7.8,
+     "word": "word/lise-formlar-aralik.docx"
+    },
+    {
+     "ad": "Aralık Aylık Çalışma Planı (Word)",
+     "pdf": "word/lise-aylik-calisma-plani-aralik.docx",
+     "sayfa": 4,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "Veli İzin Belgesi (Word)",
+     "pdf": "word/lise-veli-izin-aralik.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ayet-hadis-lise-aralik",
+   "baslik": "Lise · ÇEDES Aralık Ayet ve Hadis Afişleri",
+   "aciklama": "Her hafta için iki afiş (10 afiş): Mesajını Güçlendir (ayet ve hadis) ile Özlü Söz ve Esmâ-i Hüsnâ; Duyarlılık, Adalet, Özgürlük, Dürüstlük. Kılavuzun “Mesajını Güçlendir” bölümlerinden, kaynak gösterimleriyle.",
+   "kapak": "kapak/ayet-hadis-lise-aralik.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 2,
+   "nasil": [
+    "Her hafta için iki afiş vardır (10 afiş). O haftanın afişlerini değerler panosuna ya da sınıf panosuna asın.",
+    "Afişlerdeki ayet mealleri, hadisler, Esmâ-i Hüsnâ ve özlü sözler, Din Öğretimi Genel Müdürlüğünün ÇEDES Eğitici Kılavuzu (Aralık 2026, Lise) “Mesajını Güçlendir” bölümlerinden kaynak gösterimleriyle birlikte aynen alınmıştır; her afişin altında kılavuzun sayfa numarası yazılıdır.",
+    "Renkli basılması önerilir; A3'e büyütülebilir."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Ayet ve Hadis Afişleri (Lise, Aralık)",
+     "pdf": "pdf/lise-ayet-hadis-aralik.pdf",
+     "sayfa": 10,
+     "boyutMB": 1.5
+    }
+   ]
+  },
+  {
    "id": "pano-susleme",
    "baslik": "ÇEDES Pano Süsleme Seti",
    "aciklama": "Pano başlığı, şerit başlıklar, Ayın Değeri afişleri ve desen şeritleri; okul öncesinden liseye.",
