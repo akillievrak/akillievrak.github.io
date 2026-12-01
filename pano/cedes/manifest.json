@@ -336,6 +336,12 @@
      "pdf": "word/ilkokul-veli-izin-aralik.docx",
      "sayfa": 1,
      "boyutMB": 0.1
+    },
+    {
+     "ad": "Veli Mektubu (Word)",
+     "pdf": "word/ilkokul-veli-mektubu-aralik.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
     }
    ]
   },
@@ -398,6 +404,12 @@
     {
      "ad": "Veli İzin Belgesi (Word)",
      "pdf": "word/ortaokul-veli-izin-aralik.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "Veli Mektubu (Word)",
+     "pdf": "word/ortaokul-veli-mektubu-aralik.docx",
      "sayfa": 1,
      "boyutMB": 0.1
     }
@@ -464,6 +476,12 @@
      "pdf": "word/lise-veli-izin-aralik.docx",
      "sayfa": 1,
      "boyutMB": 0.1
+    },
+    {
+     "ad": "Veli Mektubu (Word)",
+     "pdf": "word/lise-veli-mektubu-aralik.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
     }
    ]
   },
@@ -487,6 +505,30 @@
      "pdf": "pdf/lise-ayet-hadis-aralik.pdf",
      "sayfa": 10,
      "boyutMB": 1.5
+    }
+   ]
+  },
+  {
+   "id": "pano-aralik",
+   "baslik": "ÇEDES Aralık Pano Seti",
+   "aciklama": "Aralık değerleri (Duyarlılık, Adalet, Özgürlük, Dürüstlük) için pano seti; okul öncesinden liseye: “ARALIK AYI DEĞERLERİMİZ” pano başlığı ve değerler şeridi, 4 Ayın Değeri afişi (tanım ve özlü sözle), 5 Haftanın Değeri kartı (tarihleriyle), söz şeritleri, “DEĞERLERİMİZ” flaması, kar taneleri, İyilik Ağacı ve yaprakları, konuşma balonları.",
+   "kapak": "kapak/pano-aralik.jpg",
+   "aktif": true,
+   "kademe": "hepsi",
+   "ay": "aralik",
+   "sira": 3,
+   "nasil": [
+    "Kesik çizgilerden kesin. Renkli baskı önerilir; kalın kâğıt veya karton daha dayanıklı olur.",
+    "Ekim setindeki “ÇEDES” harfleri, desen şeritleri ve köşe süsleriyle birlikte kullanılabilir.",
+    "Haftanın Değeri kartını her hafta değiştirerek panoyu güncel tutabilirsiniz.",
+    "Değerler, tarihler ve sözler MEB Din Öğretimi Genel Müdürlüğü ÇEDES Aralık 2026 Eğitici Kılavuzlarından; tanımlar kılavuzdaki veli mektubundan alınmıştır. İyilik Ağacı öneri niteliğindedir."
+   ],
+   "dosyalar": [
+    {
+     "ad": "ÇEDES Aralık Pano Seti",
+     "pdf": "pdf/pano-aralik.pdf",
+     "sayfa": 19,
+     "boyutMB": 5.8
     }
    ]
   },
