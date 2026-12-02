@@ -858,7 +858,7 @@
   },
   {
    "id": "gecici-1.8.2-dz-aralik-lise",
-   "baslik": "Aralık Etkinlik Kâğıtları (Renkli PDF)",
+   "baslik": "Lise · Aralık · Etkinlik Kâğıtları",
    "aciklama": "Aralık etkinlik materyallerinin renkli PDF'leri; Word hâlleri yeni sürümde Hazır Evrak ekranında.",
    "kapak": "kapak/gecici-1.8.2-dz-aralik-lise.jpg",
    "aktif": true,
@@ -889,6 +889,96 @@
      "pdf": "pdf/8-Lise-En-Dogru-Dijital-Icerik-Basvuru-ve-Icerik-Formu.pdf",
      "sayfa": 1,
      "boyutMB": 0.3
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ilkokul-ornek-pano",
+   "baslik": "İlkokul · Aralık · Örnek Çalışma ve Pano Seti",
+   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Cümle / Afiş Çalışma Kâğıdı doldurulmuş örneği (Eylem Planı 4.3) ve “Kelimelerimiz, Hazinemiz” pano seti (pano başlığı, anlamları TDK’den kelime kartları).",
+   "kapak": "kapak/dz-aralik-ilkokul-ornek-pano.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Cümle / Afiş Çalışma Kâğıdı (Örnek)",
+     "pdf": "pdf/1-Ilkokul-Cumle-Afis-ORNEK.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.4
+    },
+    {
+     "ad": "Kelime Hazinem Pano Seti",
+     "pdf": "pdf/8-Ilkokul-Kelime-Hazinem-Pano-Seti.pdf",
+     "sayfa": 3,
+     "boyutMB": 0.9
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ortaokul-ornek-pano",
+   "baslik": "Ortaokul · Aralık · Örnek Çalışma ve Pano Seti",
+   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Şehrimin Dil Hazineleri doldurulmuş örneği (Eylem Planı 4.3; örnek şehir Van) ve “Şehrimin Dil Hazineleri” pano seti (pano başlığı, öğrencilerin dolduracağı dil hazinesi kartları).",
+   "kapak": "kapak/dz-aralik-ortaokul-ornek-pano.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Şehrimin Dil Hazineleri (Örnek)",
+     "pdf": "pdf/2-Ortaokul-Sehrimin-Dil-Hazineleri-ORNEK.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.5
+    },
+    {
+     "ad": "Şehrimin Dil Hazineleri Pano Seti",
+     "pdf": "pdf/9-Ortaokul-Sehrimin-Dil-Hazineleri-Pano-Seti.pdf",
+     "sayfa": 4,
+     "boyutMB": 1.1
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-lise-ornek-pano",
+   "baslik": "Lise · Aralık · Örnek Çalışmalar ve Pano Seti",
+   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Yapay Zekâda Türkçenin Doğru Kullanımı tasarım taslağı, Doğrusu Daha Güzel! afişi, Dijital Sözlük kısa video senaryosu ve Sosyal Medya Dili Sözlükçesi doldurulmuş örnekleri; “Sosyal Medyada Dilin Doğru Kullanımı” pano seti (pano başlığı, Doğrusu Ne? kartları).",
+   "kapak": "kapak/dz-aralik-lise-ornek-pano.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Yapay Zekâda Türkçenin Doğru Kullanımı (Örnek)",
+     "pdf": "pdf/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-ORNEK.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    },
+    {
+     "ad": "Doğrusu Daha Güzel! Afişi (Örnek)",
+     "pdf": "pdf/4-Lise-Dogrusu-Daha-Guzel-Afis-ORNEK.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.2
+    },
+    {
+     "ad": "Dijital Sözlük Video Senaryosu (Örnek)",
+     "pdf": "pdf/5-Lise-Dijital-Sozluk-Video-Senaryosu-ORNEK.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    },
+    {
+     "ad": "Sosyal Medya Dili Sözlükçesi (Örnek)",
+     "pdf": "pdf/6-Lise-Sosyal-Medya-Dili-Sozlukcesi-ORNEK.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3
+    },
+    {
+     "ad": "Sosyal Medyada Dil Pano Seti",
+     "pdf": "pdf/7-Lise-Sosyal-Medyada-Dil-Pano-Seti.pdf",
+     "sayfa": 4,
+     "boyutMB": 1.0
     }
    ]
   }
