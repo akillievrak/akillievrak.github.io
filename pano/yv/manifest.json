@@ -205,6 +205,82 @@
      "word": "word/yv-kasim-lise-formlar.docx"
     }
    ]
+  },
+  {
+   "id": "aralik-okul-oncesi",
+   "baslik": "Okul Öncesi · Aralık · Yeşil Vatan Tasarruf ve Tüketim Bilinci Ayı Seti",
+   "aciklama": "Aralık ayında neler yapılır, her etkinlik nasıl uygulanır? Hepsi ilk sayfalarda sade bir dille. Ardından pano afişleri ve kartları, MEB’in materyalleri, örnekli ve boş çalışma kâğıtları.",
+   "kapak": "kapak/yv-aralik-okul-oncesi.jpg",
+   "aktif": true,
+   "kademe": "okulOncesi",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Tasarruf ve Tüketim Bilinci Ayı Seti (Okul Öncesi)",
+     "pdf": "pdf/yv-aralik-okul-oncesi.pdf",
+     "sayfa": 25,
+     "boyutMB": 6.7,
+     "word": "word/yv-aralik-okul-oncesi-formlar.docx"
+    }
+   ]
+  },
+  {
+   "id": "aralik-ilkokul",
+   "baslik": "İlkokul · Aralık · Yeşil Vatan Tasarruf ve Tüketim Bilinci Ayı Seti",
+   "aciklama": "Aralık ayında neler yapılır, her etkinlik nasıl uygulanır? Hepsi ilk sayfalarda sade bir dille. Ardından pano afişleri ve kartları, MEB’in materyalleri, örnekli ve boş çalışma kâğıtları.",
+   "kapak": "kapak/yv-aralik-ilkokul.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Tasarruf ve Tüketim Bilinci Ayı Seti (İlkokul)",
+     "pdf": "pdf/yv-aralik-ilkokul.pdf",
+     "sayfa": 39,
+     "boyutMB": 8.3,
+     "word": "word/yv-aralik-ilkokul-formlar.docx"
+    }
+   ]
+  },
+  {
+   "id": "aralik-ortaokul",
+   "baslik": "Ortaokul · Aralık · Yeşil Vatan Tasarruf ve Tüketim Bilinci Ayı Seti",
+   "aciklama": "Aralık ayında neler yapılır, her etkinlik nasıl uygulanır? Hepsi ilk sayfalarda sade bir dille. Ardından pano afişleri ve kartları, MEB’in materyalleri, örnekli ve boş çalışma kâğıtları.",
+   "kapak": "kapak/yv-aralik-ortaokul.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Tasarruf ve Tüketim Bilinci Ayı Seti (Ortaokul)",
+     "pdf": "pdf/yv-aralik-ortaokul.pdf",
+     "sayfa": 40,
+     "boyutMB": 9.7,
+     "word": "word/yv-aralik-ortaokul-formlar.docx"
+    }
+   ]
+  },
+  {
+   "id": "aralik-lise",
+   "baslik": "Lise · Aralık · Yeşil Vatan Tasarruf ve Tüketim Bilinci Ayı Seti",
+   "aciklama": "Aralık ayında neler yapılır, her etkinlik nasıl uygulanır? Hepsi ilk sayfalarda sade bir dille. Ardından pano afişleri ve kartları, MEB’in materyalleri, örnekli ve boş çalışma kâğıtları.",
+   "kapak": "kapak/yv-aralik-lise.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 1,
+   "dosyalar": [
+    {
+     "ad": "Tasarruf ve Tüketim Bilinci Ayı Seti (Lise)",
+     "pdf": "pdf/yv-aralik-lise.pdf",
+     "sayfa": 28,
+     "boyutMB": 5.8,
+     "word": "word/yv-aralik-lise-formlar.docx"
+    }
+   ]
   }
  ]
 }
