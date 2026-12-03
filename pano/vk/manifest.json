@@ -3,6 +3,51 @@
  "guncelleme": "2026-11-05",
  "paketler": [
   {
+   "id": "vk-aralik-etkinlik-ilkokul",
+   "baslik": "İlkokul · Vakti Kuşanmak Aralık Etkinlikleri",
+   "aciklama": "Aralık ayının beş örnek faaliyeti için materyaller: Tarihî Camilerde Oryantiring; Evde Huzur Köşem; Namaz Konulu Kahoot Yarışması; Çılgın Çorap Bahane, Haydi Sen De Mescide; Kilitleri Aç, Vakti Kuşan!. Word: veli izin belgeleri, veli bilgilendirme notu ve yarışma sonuç tutanağı. İlkokul ve ortaokul için ortak set. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Aralık Ayı Örnek Faaliyetleri.",
+   "kapak": "kapak/vk-aralik-etkinlik-ilkogretim.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 1,
+   "nasil": [
+    "Tarihî Camilerde Oryantiring: Takvim okul idaresi, İHL Meslek Dersleri zümresi ve DKAB zümresi tarafından belirlenir.",
+    "Evde Huzur Köşem: Eğitim-öğretim yılı başında veya dönem içinde belirlenen 2–3 haftalık uygulama periyodu; etkinlik tüm yıl boyunca evde sürdürülebilir.",
+    "Namaz Konulu Kahoot Yarışması: Takvim okul idaresi, DKAB ve İHL Meslek Dersleri zümreleri ile proje ekibi tarafından belirlenir.",
+    "Çılgın Çorap Bahane, Haydi Sen De Mescide: Takvim okul yönetiminin koordinasyonunda İHL Meslek Dersleri zümresi ve DKAB zümresinin iş birliğiyle belirlenir.",
+    "Kilitleri Aç, Vakti Kuşan!: 40 gün süreli uygulama.",
+    "Katılım gönüllülük esasına dayanır; öğrencilerin bireysel ibadet durumları takip, puanlama, karşılaştırma veya başarı ölçütü hâline getirilemez (Genel Esaslar 2 ve 8)."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Aralık Etkinlik Materyalleri (İlköğretim)",
+     "pdf": "pdf/vk-aralik-ilkogretim-etkinlik-materyalleri.pdf",
+     "sayfa": 24,
+     "boyutMB": 8.1,
+     "word": "word/vk-aralik-ilkogretim-formlar.docx"
+    }
+   ]
+  },
+  {
+   "id": "vk-aralik-pano-ilkokul",
+   "baslik": "İlkokul · Vakti Kuşanmak Aralık Pano Seti",
+   "aciklama": "Bu Ayın Etkinlikleri afişi, pano başlığı, bayrak harfler, ay, yıldız, cami ve kitap süsleri. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Aralık Ayı Örnek Faaliyetleri.",
+   "kapak": "kapak/vk-aralik-pano-ilkokul.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Aralık Pano Seti (İlkokul)",
+     "pdf": "pdf/vk-aralik-pano-seti-ilkokul.pdf",
+     "sayfa": 6,
+     "boyutMB": 1.6
+    }
+   ]
+  },
+  {
    "id": "vk-kasim-etkinlik-ilkokul",
    "baslik": "İlkokul · Vakti Kuşanmak Kasım Etkinlikleri",
    "aciklama": "Kasım ayının beş örnek faaliyeti için materyaller: Seccadem: Miraç’a Çıkan Kıssalar, Büyüğümden Dinledim: Heybemdeki Altın, Ailemle Huzur Vakitleri, Abdestten Namaza Tekerleme Atölyesi, Namaz Temalı Tabu Oyunu. Word: veli bilgilendirme yazıları ve Huzur Vakitleri Günlüğü. İlkokul ve ortaokul için ortak set. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Kasım Ayı Örnek Faaliyetleri.",
@@ -88,6 +133,51 @@
    ]
   },
   {
+   "id": "vk-aralik-etkinlik-ortaokul",
+   "baslik": "Ortaokul · Vakti Kuşanmak Aralık Etkinlikleri",
+   "aciklama": "Aralık ayının beş örnek faaliyeti için materyaller: Tarihî Camilerde Oryantiring; Evde Huzur Köşem; Namaz Konulu Kahoot Yarışması; Çılgın Çorap Bahane, Haydi Sen De Mescide; Kilitleri Aç, Vakti Kuşan!. Word: veli izin belgeleri, veli bilgilendirme notu ve yarışma sonuç tutanağı. İlkokul ve ortaokul için ortak set. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Aralık Ayı Örnek Faaliyetleri.",
+   "kapak": "kapak/vk-aralik-etkinlik-ilkogretim.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 1,
+   "nasil": [
+    "Tarihî Camilerde Oryantiring: Takvim okul idaresi, İHL Meslek Dersleri zümresi ve DKAB zümresi tarafından belirlenir.",
+    "Evde Huzur Köşem: Eğitim-öğretim yılı başında veya dönem içinde belirlenen 2–3 haftalık uygulama periyodu; etkinlik tüm yıl boyunca evde sürdürülebilir.",
+    "Namaz Konulu Kahoot Yarışması: Takvim okul idaresi, DKAB ve İHL Meslek Dersleri zümreleri ile proje ekibi tarafından belirlenir.",
+    "Çılgın Çorap Bahane, Haydi Sen De Mescide: Takvim okul yönetiminin koordinasyonunda İHL Meslek Dersleri zümresi ve DKAB zümresinin iş birliğiyle belirlenir.",
+    "Kilitleri Aç, Vakti Kuşan!: 40 gün süreli uygulama.",
+    "Katılım gönüllülük esasına dayanır; öğrencilerin bireysel ibadet durumları takip, puanlama, karşılaştırma veya başarı ölçütü hâline getirilemez (Genel Esaslar 2 ve 8)."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Aralık Etkinlik Materyalleri (İlköğretim)",
+     "pdf": "pdf/vk-aralik-ilkogretim-etkinlik-materyalleri.pdf",
+     "sayfa": 24,
+     "boyutMB": 8.1,
+     "word": "word/vk-aralik-ilkogretim-formlar.docx"
+    }
+   ]
+  },
+  {
+   "id": "vk-aralik-pano-ortaokul",
+   "baslik": "Ortaokul · Vakti Kuşanmak Aralık Pano Seti",
+   "aciklama": "Bu Ayın Etkinlikleri afişi, pano başlığı, bayrak harfler, ay, yıldız, cami ve kitap süsleri. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Aralık Ayı Örnek Faaliyetleri.",
+   "kapak": "kapak/vk-aralik-pano-ortaokul.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Aralık Pano Seti (Ortaokul)",
+     "pdf": "pdf/vk-aralik-pano-seti-ortaokul.pdf",
+     "sayfa": 6,
+     "boyutMB": 1.6
+    }
+   ]
+  },
+  {
    "id": "vk-kasim-etkinlik-ortaokul",
    "baslik": "Ortaokul · Vakti Kuşanmak Kasım Etkinlikleri",
    "aciklama": "Kasım ayının beş örnek faaliyeti için materyaller: Seccadem: Miraç’a Çıkan Kıssalar, Büyüğümden Dinledim: Heybemdeki Altın, Ailemle Huzur Vakitleri, Abdestten Namaza Tekerleme Atölyesi, Namaz Temalı Tabu Oyunu. Word: veli bilgilendirme yazıları ve Huzur Vakitleri Günlüğü. İlkokul ve ortaokul için ortak set. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Kasım Ayı Örnek Faaliyetleri.",
@@ -169,6 +259,51 @@
      "sayfa": 2,
      "boyutMB": 0.2,
      "word": "word/vk-ortaokul-4-ogretmen-duyurusu-ve-veli-bilgilendirme.docx"
+    }
+   ]
+  },
+  {
+   "id": "vk-aralik-etkinlik-lise",
+   "baslik": "Lise · Vakti Kuşanmak Aralık Etkinlikleri",
+   "aciklama": "Aralık ayının beş örnek faaliyeti için materyaller: Mikrofon Sende, Kuşaktan Kuşağa Secde, Namaz Pusulası, Gençlik Kürsüsü Panelleri, Cuma Namazında Buluşuyoruz. Word: görüntü ve ses kullanım izin formu, davetiye ve kayıt formu, Namaz Pusulası öğrenci şablonu, panel planı, veli bilgilendirme ve izin belgesi. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Aralık Ayı Örnek Faaliyetleri.",
+   "kapak": "kapak/vk-aralik-etkinlik-ortaogretim.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 1,
+   "nasil": [
+    "Mikrofon Sende: Faaliyet, röportaj yapılacak kişi sayısına ve hazırlanacak video içeriklerinin kapsamına göre planlanır.",
+    "Kuşaktan Kuşağa Secde: Takvim okul idaresi, İHL Meslek Dersleri zümresi ve DKAB zümresi iş birliğiyle belirlenir; ayda 1 veya 2 kez, özel gün ve haftalarda düzenlenmesi tavsiye edilir.",
+    "Namaz Pusulası: Etkinlik öncesinde öğrencilere bilgi verilerek çalışma şablonları hazırlanır; öğrenciler bireysel veya grup hâlinde kendi namaz pusulalarını oluşturur.",
+    "Gençlik Kürsüsü Panelleri: Panelin 40–60 dakika içerisinde gerçekleştirilmesi önerilir.",
+    "Cuma Namazında Buluşuyoruz: Eğitim-öğretim yılı boyunca her hafta cuma günü, cuma namazı saatlerinde uygulanır; veli izin belgesi bulunan öğrenciler katılır.",
+    "Katılım gönüllülük esasına dayanır; öğrencilerin bireysel ibadet durumları takip, puanlama, karşılaştırma veya başarı ölçütü hâline getirilemez (Genel Esaslar 2 ve 8)."
+   ],
+   "dosyalar": [
+    {
+     "ad": "Aralık Etkinlik Materyalleri (Ortaöğretim)",
+     "pdf": "pdf/vk-aralik-ortaogretim-etkinlik-materyalleri.pdf",
+     "sayfa": 25,
+     "boyutMB": 8.4,
+     "word": "word/vk-aralik-ortaogretim-formlar.docx"
+    }
+   ]
+  },
+  {
+   "id": "vk-aralik-pano-lise",
+   "baslik": "Lise · Vakti Kuşanmak Aralık Pano Seti",
+   "aciklama": "Bu Ayın Etkinlikleri afişi, pano başlığı, bayrak harfler, ay, yıldız, cami ve kitap süsleri. Kaynak: DÖGM Vakti Kuşanmak Etkinlikleri Uygulama Usul ve Esasları ve Aralık Ayı Örnek Faaliyetleri.",
+   "kapak": "kapak/vk-aralik-pano-lise.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Aralık Pano Seti (Lise)",
+     "pdf": "pdf/vk-aralik-pano-seti-lise.pdf",
+     "sayfa": 6,
+     "boyutMB": 1.6
     }
    ]
   },
