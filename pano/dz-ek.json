@@ -1,0 +1,359 @@
+{
+ "surum": 1,
+ "gizle": [
+  "gecici-1.8.2-dz-aralik-okul-oncesi",
+  "gecici-1.8.2-dz-aralik-ilkokul",
+  "gecici-1.8.2-dz-aralik-ortaokul",
+  "gecici-1.8.2-dz-aralik-lise"
+ ],
+ "paketler": [
+  {
+   "id": "dz-aralik-okul-oncesi-etkinlik",
+   "baslik": "Okul Öncesi · Aralık · Etkinlik Materyalleri",
+   "aciklama": "Aralık etkinlik materyalleri; PDF ve Word hâlleri.",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-okul-oncesi.jpg",
+   "aktif": true,
+   "kademe": "okulOncesi",
+   "ay": "aralik",
+   "sira": 1,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "Aralık Etkinlik Materyalleri",
+    "Uzman Davet Yazısı",
+    "Bilinmeyen Kelime Kartları",
+    "Etkileşimli Kitap Okuma Günlük Akış Örneği",
+    "Uzman ile Etkinlik Tutanağı",
+    "tutanak"
+   ],
+   "dosyalar": [
+    {
+     "ad": "Uzman Davet Yazısı",
+     "pdf": "word/6-Okul-Oncesi-Uzman-Davet-Yazisi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "Bilinmeyen Kelime Kartları",
+     "pdf": "pdf/7-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.5,
+     "word": "word/7-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari.docx"
+    },
+    {
+     "ad": "Etkileşimli Kitap Okuma Günlük Akış Örneği",
+     "pdf": "pdf/10-Okul-Oncesi-Etkilesimli-Kitap-Okuma-Gunluk-Akis-Ornegi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3,
+     "word": "word/10-Okul-Oncesi-Etkilesimli-Kitap-Okuma-Gunluk-Akis-Ornegi.docx"
+    },
+    {
+     "ad": "Uzman ile Etkinlik Tutanağı",
+     "pdf": "word/11-Okul-Oncesi-Uzman-ile-Etkinlik-Tutanagi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ilkokul-hikaye-seti",
+   "baslik": "İlkokul · Aralık · Hikâye Yarışması Okul İçi Seti",
+   "aciklama": "İl şartnamesi gönderilirse o esas alınır.",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ilkokul.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 3,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "Hikâye Yarışması Okul İçi Seti",
+    "Okul İçi Yarışma Şartnamesi",
+    "EK-1 Katılım Formu",
+    "EK-2 Veli İzin Belgesi",
+    "EK-3 Değerlendirme Çizelgesi",
+    "EK-4 Sonuç Tutanağı",
+    "Hikâye Yazım Kâğıdı",
+    "tutanak"
+   ],
+   "dosyalar": [
+    {
+     "ad": "Okul İçi Yarışma Şartnamesi",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-1-Okul-Ici-Yarisma-Sartnamesi.docx",
+     "sayfa": 2,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-1 Katılım Formu",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-2-EK-1-Katilim-Formu.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-2 Veli İzin Belgesi",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-3-EK-2-Veli-Izin-Belgesi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-3 Değerlendirme Çizelgesi",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-4-EK-3-Degerlendirme-Cizelgesi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-4 Sonuç Tutanağı",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-5-EK-4-Sonuc-Tutanagi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "Hikâye Yazım Kâğıdı",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-6-Hikaye-Yazim-Kagidi.docx",
+     "sayfa": 2,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ilkokul-secim-tutanagi",
+   "baslik": "İlkokul · Aralık · En İyi Cümle/Afiş Seçim Tutanağı",
+   "aciklama": "",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ilkokul.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 4,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "En İyi Cümle/Afiş Seçim Tutanağı",
+    "En İyi Cümle/Afiş Seçim Tutanağı",
+    "tutanak"
+   ],
+   "dosyalar": [
+    {
+     "ad": "En İyi Cümle/Afiş Seçim Tutanağı",
+     "pdf": "word/En-Iyi-Cumle-Afis-Secim-Tutanagi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ilkokul-etkinlik",
+   "baslik": "İlkokul · Aralık · Cümle/Afiş Çalışma Kâğıdı",
+   "aciklama": "Aralık etkinlik materyalleri; PDF ve Word hâlleri.",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ilkokul.jpg",
+   "aktif": true,
+   "kademe": "ilkokul",
+   "ay": "aralik",
+   "sira": 1,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "Aralık Etkinlik Materyali – Cümle/Afiş Çalışma Kâğıdı",
+    "Cümle/Afiş Çalışma Kâğıdı"
+   ],
+   "dosyalar": [
+    {
+     "ad": "Cümle/Afiş Çalışma Kâğıdı",
+     "pdf": "pdf/1-Ilkokul-Cumle-Afis-Calisma-Kagidi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3,
+     "word": "word/1-Ilkokul-Cumle-Afis-Calisma-Kagidi.docx"
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ortaokul-hikaye-seti",
+   "baslik": "Ortaokul · Aralık · Hikâye Yarışması Okul İçi Seti",
+   "aciklama": "İl şartnamesi gönderilirse o esas alınır.",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ortaokul.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 3,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "Hikâye Yarışması Okul İçi Seti",
+    "Okul İçi Yarışma Şartnamesi",
+    "EK-1 Katılım Formu",
+    "EK-2 Veli İzin Belgesi",
+    "EK-3 Değerlendirme Çizelgesi",
+    "EK-4 Sonuç Tutanağı",
+    "Hikâye Yazım Kâğıdı",
+    "tutanak"
+   ],
+   "dosyalar": [
+    {
+     "ad": "Okul İçi Yarışma Şartnamesi",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-1-Okul-Ici-Yarisma-Sartnamesi.docx",
+     "sayfa": 2,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-1 Katılım Formu",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-2-EK-1-Katilim-Formu.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-2 Veli İzin Belgesi",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-3-EK-2-Veli-Izin-Belgesi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-3 Değerlendirme Çizelgesi",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-4-EK-3-Degerlendirme-Cizelgesi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "EK-4 Sonuç Tutanağı",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-5-EK-4-Sonuc-Tutanagi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "Hikâye Yazım Kâğıdı",
+     "pdf": "word/Sozden-Gonule-Kopruler-Kur-6-Hikaye-Yazim-Kagidi.docx",
+     "sayfa": 2,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ortaokul-secim-tutanagi",
+   "baslik": "Ortaokul · Aralık · En İyi Cümle/Afiş Seçim Tutanağı",
+   "aciklama": "",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ortaokul.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 4,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "En İyi Cümle/Afiş Seçim Tutanağı",
+    "En İyi Cümle/Afiş Seçim Tutanağı",
+    "tutanak"
+   ],
+   "dosyalar": [
+    {
+     "ad": "En İyi Cümle/Afiş Seçim Tutanağı",
+     "pdf": "word/En-Iyi-Cumle-Afis-Secim-Tutanagi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-ortaokul-etkinlik",
+   "baslik": "Ortaokul · Aralık · Şehrimin Dil Hazineleri Çalışma Kâğıdı",
+   "aciklama": "Aralık etkinlik materyalleri; PDF ve Word hâlleri.",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-ortaokul.jpg",
+   "aktif": true,
+   "kademe": "ortaokul",
+   "ay": "aralik",
+   "sira": 1,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "Aralık Etkinlik Materyali – Şehrimin Dil Hazineleri Çalışma Kâğıdı",
+    "Şehrimin Dil Hazineleri Çalışma Kâğıdı"
+   ],
+   "dosyalar": [
+    {
+     "ad": "Şehrimin Dil Hazineleri Çalışma Kâğıdı",
+     "pdf": "pdf/2-Ortaokul-Sehrimin-Dil-Hazineleri-Calisma-Kagidi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3,
+     "word": "word/2-Ortaokul-Sehrimin-Dil-Hazineleri-Calisma-Kagidi.docx"
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-lise-etkinlik",
+   "baslik": "Lise · Aralık · Etkinlik Materyalleri",
+   "aciklama": "Aralık etkinlik materyalleri; PDF ve Word hâlleri.",
+   "kapak": "kapak/gecici-1.8.2-dz-aralik-lise.jpg",
+   "aktif": true,
+   "kademe": "lise",
+   "ay": "aralik",
+   "sira": 1,
+   "anahtarlar": [
+    "DZ",
+    "Word",
+    "etkinlik materyali",
+    "Aralık Etkinlik Materyalleri",
+    "Yapay Zekâda Türkçenin Doğru Kullanımı Tasarım Taslağı",
+    "Yapay Zekâ Tasarım Yarışması · Şartname ve Değerlendirme",
+    "Dijital Sözlük Video Senaryo Formu",
+    "Sosyal Medya Dili Sözlükçesi",
+    "En Doğru Dijital İçerik Başvuru ve İçerik Formu",
+    "En Doğru Dijital İçerik Okul Ön Değerlendirme Tutanağı",
+    "En Doğru Dijital İçerik Eser Değerlendirme Formu",
+    "tutanak"
+   ],
+   "dosyalar": [
+    {
+     "ad": "Yapay Zekâda Türkçenin Doğru Kullanımı Tasarım Taslağı",
+     "pdf": "pdf/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-Tasarim-Taslagi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3,
+     "word": "word/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-Tasarim-Taslagi.docx"
+    },
+    {
+     "ad": "Yapay Zekâ Tasarım Yarışması · Şartname ve Değerlendirme",
+     "pdf": "pdf/13-Lise-Yapay-Zeka-Tasarim-Yarismasi-Sartname-ve-Degerlendirme.pdf",
+     "sayfa": 4,
+     "boyutMB": 0.1,
+     "word": "word/13-Lise-Yapay-Zeka-Tasarim-Yarismasi-Sartname-ve-Degerlendirme.docx"
+    },
+    {
+     "ad": "Dijital Sözlük Video Senaryo Formu",
+     "pdf": "pdf/4-Lise-Dijital-Sozluk-Video-Senaryo-Formu.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.2,
+     "word": "word/4-Lise-Dijital-Sozluk-Video-Senaryo-Formu.docx"
+    },
+    {
+     "ad": "Sosyal Medya Dili Sözlükçesi",
+     "pdf": "pdf/5-Lise-Sosyal-Medya-Dili-Sozlukcesi.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.2,
+     "word": "word/5-Lise-Sosyal-Medya-Dili-Sozlukcesi.docx"
+    },
+    {
+     "ad": "En Doğru Dijital İçerik Başvuru ve İçerik Formu",
+     "pdf": "pdf/8-Lise-En-Dogru-Dijital-Icerik-Basvuru-ve-Icerik-Formu.pdf",
+     "sayfa": 1,
+     "boyutMB": 0.3,
+     "word": "word/8-Lise-En-Dogru-Dijital-Icerik-Basvuru-ve-Icerik-Formu.docx"
+    },
+    {
+     "ad": "En Doğru Dijital İçerik Okul Ön Değerlendirme Tutanağı",
+     "pdf": "word/9-Lise-En-Dogru-Dijital-Icerik-Okul-On-Degerlendirme-Tutanagi.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    },
+    {
+     "ad": "En Doğru Dijital İçerik Eser Değerlendirme Formu",
+     "pdf": "word/12-Lise-En-Dogru-Dijital-Icerik-Eser-Degerlendirme-Formu.docx",
+     "sayfa": 1,
+     "boyutMB": 0.1
+    }
+   ]
+  }
+ ]
+}
