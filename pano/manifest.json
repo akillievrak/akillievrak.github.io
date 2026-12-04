@@ -903,7 +903,7 @@
    "id": "dz-aralik-ilkokul-ornek-pano",
    "baslik": "İlkokul · Aralık · Örnek Çalışma ve Pano Seti",
    "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Cümle / Afiş Çalışma Kâğıdı doldurulmuş örneği (Eylem Planı 4.3) ve “Kelimelerimiz, Hazinemiz” pano seti (pano başlığı, anlamları TDK’den kelime kartları).",
-   "kapak": "kapak/dz-aralik-ilkokul-ornek-pano.jpg",
+   "kapak": "kapak/dz-aralik-ilkokul-ornek-pano-v2.jpg",
    "aktif": true,
    "kademe": "ilkokul",
    "ay": "aralik",
@@ -911,9 +911,9 @@
    "dosyalar": [
     {
      "ad": "Cümle / Afiş Çalışma Kâğıdı (Örnek)",
-     "pdf": "pdf/1-Ilkokul-Cumle-Afis-ORNEK.pdf",
-     "sayfa": 1,
-     "boyutMB": 0.4
+     "pdf": "pdf/1-Ilkokul-Cumle-Afis-ORNEK-v2.pdf",
+     "sayfa": 4,
+     "boyutMB": 1.8
     },
     {
      "ad": "Kelime Hazinem Pano Seti",
@@ -927,7 +927,7 @@
    "id": "dz-aralik-ortaokul-ornek-pano",
    "baslik": "Ortaokul · Aralık · Örnek Çalışma ve Pano Seti",
    "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Şehrimin Dil Hazineleri doldurulmuş örneği (Eylem Planı 4.3; örnek şehir Van) ve “Şehrimin Dil Hazineleri” pano seti (pano başlığı, öğrencilerin dolduracağı dil hazinesi kartları).",
-   "kapak": "kapak/dz-aralik-ortaokul-ornek-pano.jpg",
+   "kapak": "kapak/dz-aralik-ortaokul-ornek-pano-v2.jpg",
    "aktif": true,
    "kademe": "ortaokul",
    "ay": "aralik",
@@ -935,9 +935,9 @@
    "dosyalar": [
     {
      "ad": "Şehrimin Dil Hazineleri (Örnek)",
-     "pdf": "pdf/2-Ortaokul-Sehrimin-Dil-Hazineleri-ORNEK.pdf",
-     "sayfa": 1,
-     "boyutMB": 0.5
+     "pdf": "pdf/2-Ortaokul-Sehrimin-Dil-Hazineleri-ORNEK-v2.pdf",
+     "sayfa": 7,
+     "boyutMB": 4.5
     },
     {
      "ad": "Şehrimin Dil Hazineleri Pano Seti",
@@ -951,7 +951,7 @@
    "id": "dz-aralik-lise-ornek-pano",
    "baslik": "Lise · Aralık · Örnek Çalışmalar ve Pano Seti",
    "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Yapay Zekâda Türkçenin Doğru Kullanımı tasarım taslağı, Doğrusu Daha Güzel! afişi, Dijital Sözlük kısa video senaryosu ve Sosyal Medya Dili Sözlükçesi doldurulmuş örnekleri; “Sosyal Medyada Dilin Doğru Kullanımı” pano seti (pano başlığı, Doğrusu Ne? kartları).",
-   "kapak": "kapak/dz-aralik-lise-ornek-pano.jpg",
+   "kapak": "kapak/dz-aralik-lise-ornek-pano-v2.jpg",
    "aktif": true,
    "kademe": "lise",
    "ay": "aralik",
@@ -959,33 +959,51 @@
    "dosyalar": [
     {
      "ad": "Yapay Zekâda Türkçenin Doğru Kullanımı (Örnek)",
-     "pdf": "pdf/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-ORNEK.pdf",
-     "sayfa": 1,
-     "boyutMB": 0.3
+     "pdf": "pdf/3-Lise-Yapay-Zekada-Turkcenin-Dogru-Kullanimi-ORNEK-v2.pdf",
+     "sayfa": 4,
+     "boyutMB": 1.2
     },
     {
      "ad": "Doğrusu Daha Güzel! Afişi (Örnek)",
-     "pdf": "pdf/4-Lise-Dogrusu-Daha-Guzel-Afis-ORNEK.pdf",
-     "sayfa": 1,
-     "boyutMB": 0.2
+     "pdf": "pdf/4-Lise-Dogrusu-Daha-Guzel-Afis-ORNEK-v2.pdf",
+     "sayfa": 4,
+     "boyutMB": 0.8
     },
     {
      "ad": "Dijital Sözlük Video Senaryosu (Örnek)",
-     "pdf": "pdf/5-Lise-Dijital-Sozluk-Video-Senaryosu-ORNEK.pdf",
-     "sayfa": 1,
-     "boyutMB": 0.3
+     "pdf": "pdf/5-Lise-Dijital-Sozluk-Video-Senaryosu-ORNEK-v2.pdf",
+     "sayfa": 4,
+     "boyutMB": 0.9
     },
     {
      "ad": "Sosyal Medya Dili Sözlükçesi (Örnek)",
-     "pdf": "pdf/6-Lise-Sosyal-Medya-Dili-Sozlukcesi-ORNEK.pdf",
-     "sayfa": 1,
-     "boyutMB": 0.3
+     "pdf": "pdf/6-Lise-Sosyal-Medya-Dili-Sozlukcesi-ORNEK-v2.pdf",
+     "sayfa": 7,
+     "boyutMB": 1.2
     },
     {
      "ad": "Sosyal Medyada Dil Pano Seti",
      "pdf": "pdf/7-Lise-Sosyal-Medyada-Dil-Pano-Seti.pdf",
      "sayfa": 4,
      "boyutMB": 1.0
+    }
+   ]
+  },
+  {
+   "id": "dz-aralik-okul-oncesi-ornek-pano",
+   "baslik": "Okul Öncesi · Aralık · Örnek Çalışmalar",
+   "aciklama": "Doldurulmuş örnek çalışma çocuklara fikir vermek içindir; kelime anlamları TDK Güncel Türkçe Sözlük’ten. Pakette: Bilinmeyen Kelime Kartları doldurulmuş örneği (Eylem Planı 4.4).",
+   "kapak": "kapak/dz-aralik-okul-oncesi-ornek-pano.jpg",
+   "aktif": true,
+   "kademe": "okulOncesi",
+   "ay": "aralik",
+   "sira": 2,
+   "dosyalar": [
+    {
+     "ad": "Bilinmeyen Kelime Kartları (Örnek)",
+     "pdf": "pdf/11-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari-ORNEK.pdf",
+     "sayfa": 4,
+     "boyutMB": 4.5
     }
    ]
   }
