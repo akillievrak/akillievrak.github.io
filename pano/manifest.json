@@ -808,9 +808,9 @@
    "dosyalar": [
     {
      "ad": "Bilinmeyen Kelime Kartları",
-     "pdf": "pdf/7-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari.pdf",
+     "pdf": "pdf/7-Okul-Oncesi-Bilinmeyen-Kelime-Kartlari-v2.pdf",
      "sayfa": 1,
-     "boyutMB": 0.5
+     "boyutMB": 0.6
     },
     {
      "ad": "Etkileşimli Kitap Okuma Günlük Akış Örneği",
@@ -902,7 +902,7 @@
   {
    "id": "dz-aralik-ilkokul-ornek-pano",
    "baslik": "İlkokul · Aralık · Örnek Çalışma ve Pano Seti",
-   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Cümle / Afiş Çalışma Kâğıdı doldurulmuş örneği (Eylem Planı 4.3) ve “Kelimelerimiz, Hazinemiz” pano seti (pano başlığı, anlamları TDK’den kelime kartları).",
+   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Cümle / Afiş Çalışması örneği (Eylem Planı 4.3; sözlükten anlamı öğrenilen 12 kelime, bu kelimelerle kurulan cümleler, üç afiş taslağı ve sınıf panosu için seçilen afiş) ve “Kelimelerimiz, Hazinemiz” pano seti (pano başlığı, anlamları TDK’den kelime kartları).",
    "kapak": "kapak/dz-aralik-ilkokul-ornek-pano-v2.jpg",
    "aktif": true,
    "kademe": "ilkokul",
@@ -926,7 +926,7 @@
   {
    "id": "dz-aralik-ortaokul-ornek-pano",
    "baslik": "Ortaokul · Aralık · Örnek Çalışma ve Pano Seti",
-   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Şehrimin Dil Hazineleri doldurulmuş örneği (Eylem Planı 4.3; örnek şehir Van) ve “Şehrimin Dil Hazineleri” pano seti (pano başlığı, öğrencilerin dolduracağı dil hazinesi kartları).",
+   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Şehrimin Dil Hazineleri örneği (Eylem Planı 4.3; Van için 16 kelimelik araştırma, kelime grupları, afiş taslakları ve seçilen afiş; Gaziantep, Trabzon ve İzmir için birer sayfa kelime araştırması) ve “Şehrimin Dil Hazineleri” pano seti (pano başlığı, öğrencilerin dolduracağı dil hazinesi kartları).",
    "kapak": "kapak/dz-aralik-ortaokul-ornek-pano-v2.jpg",
    "aktif": true,
    "kademe": "ortaokul",
@@ -950,7 +950,7 @@
   {
    "id": "dz-aralik-lise-ornek-pano",
    "baslik": "Lise · Aralık · Örnek Çalışmalar ve Pano Seti",
-   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Yapay Zekâda Türkçenin Doğru Kullanımı tasarım taslağı, Doğrusu Daha Güzel! afişi, Dijital Sözlük kısa video senaryosu ve Sosyal Medya Dili Sözlükçesi doldurulmuş örnekleri; “Sosyal Medyada Dilin Doğru Kullanımı” pano seti (pano başlığı, Doğrusu Ne? kartları).",
+   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Yapay Zekâda Türkçenin Doğru Kullanımı tasarım çalışması (16 dil yanlışının tespiti, yapay zekâ ile kontrol ve sözlükle doğrulama, dijital kart / infografik / afiş tasarımları, tasarım kararları), üç afişlik afiş seti (Doğrusu Daha Güzel!, Kuralı Bil, Doğru Yaz!, Kendi Kelimemizi Kullanalım!) ve tasarım notları, Dijital Sözlük kısa video serisi (seri takvimi ve maalesef, herkes, yalnız bölümlerinin senaryosu) ve Sosyal Medya Dili Sözlükçesi (yabancı kökenli, bozulmuş, özensiz ve yozlaştırılmış yazımlar; sınıf tartışma oturumu) örnekleri; “Sosyal Medyada Dilin Doğru Kullanımı” pano seti (pano başlığı, Doğrusu Ne? kartları).",
    "kapak": "kapak/dz-aralik-lise-ornek-pano-v2.jpg",
    "aktif": true,
    "kademe": "lise",
@@ -964,7 +964,7 @@
      "boyutMB": 1.2
     },
     {
-     "ad": "Doğrusu Daha Güzel! Afişi (Örnek)",
+     "ad": "Afiş Seti (Örnek)",
      "pdf": "pdf/4-Lise-Dogrusu-Daha-Guzel-Afis-ORNEK-v2.pdf",
      "sayfa": 4,
      "boyutMB": 0.8
