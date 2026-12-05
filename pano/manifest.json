@@ -950,7 +950,7 @@
   {
    "id": "dz-aralik-lise-ornek-pano",
    "baslik": "Lise · Aralık · Örnek Çalışmalar ve Pano Seti",
-   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Yapay Zekâda Türkçenin Doğru Kullanımı tasarım çalışması (16 dil yanlışının tespiti, yapay zekâ ile kontrol ve sözlükle doğrulama, dijital kart / infografik / afiş tasarımları, tasarım kararları), üç afişlik afiş seti (Doğrusu Daha Güzel!, Kuralı Bil, Doğru Yaz!, Kendi Kelimemizi Kullanalım!) ve tasarım notları, Dijital Sözlük kısa video serisi (seri takvimi ve maalesef, herkes, yalnız bölümlerinin senaryosu) ve Sosyal Medya Dili Sözlükçesi (yabancı kökenli, bozulmuş, özensiz ve yozlaştırılmış yazımlar; sınıf tartışma oturumu) örnekleri; “Sosyal Medyada Dilin Doğru Kullanımı” pano seti (pano başlığı, Doğrusu Ne? kartları).",
+   "aciklama": "Doldurulmuş örnek çalışmalar öğrencilere fikir vermek içindir; anlamlar ve yazımlar TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu’ndan. Pakette: Yapay Zekâda Türkçenin Doğru Kullanımı tasarım çalışması (16 dil yanlışının tespiti, yapay zekâ ile kontrol ve sözlükle doğrulama, dijital kart / infografik / afiş tasarımları, tasarım kararları), üç afişlik afiş seti (Doğrusu Daha Güzel!, Kuralı Bil, Doğru Yaz!, Kendi Kelimemizi Kullanalım!) ve tasarım notları, Dijital Sözlük kısa video serisi (seri takvimi ve maalesef, herkes, yalnız bölümlerinin senaryosu) ve Sosyal Medya Dili Sözlükçesi (alfabetik sözlük düzeninde, 85 madde; yabancı kökenli, bozulmuş, özensiz ve yozlaştırılmış yazımlar; sınıf tartışma oturumu) örnekleri; “Sosyal Medyada Dilin Doğru Kullanımı” pano seti (pano başlığı, Doğrusu Ne? kartları); “Türkçesi Varken” pano kartları (36 yabancı kelime ve TDK Güncel Türkçe Sözlük’teki Türkçe karşılıkları; 5.1 ve 5.3 etkinlikleri için).",
    "kapak": "kapak/dz-aralik-lise-ornek-pano-v2.jpg",
    "aktif": true,
    "kademe": "lise",
@@ -976,9 +976,9 @@
      "boyutMB": 0.9
     },
     {
-     "ad": "Sosyal Medya Dili Sözlükçesi (Örnek)",
-     "pdf": "pdf/6-Lise-Sosyal-Medya-Dili-Sozlukcesi-ORNEK-v2.pdf",
-     "sayfa": 7,
+     "ad": "Sosyal Medya Dili Sözlükçesi (Örnek, alfabetik)",
+     "pdf": "pdf/6-Lise-Sosyal-Medya-Dili-Sozlukcesi-ORNEK-v3.pdf",
+     "sayfa": 8,
      "boyutMB": 1.2
     },
     {
@@ -986,6 +986,12 @@
      "pdf": "pdf/7-Lise-Sosyal-Medyada-Dil-Pano-Seti.pdf",
      "sayfa": 4,
      "boyutMB": 1.0
+    },
+    {
+     "ad": "Türkçesi Varken Pano Kartları (36 kart)",
+     "pdf": "pdf/12-Lise-Turkcesi-Varken-Pano-Kartlari.pdf",
+     "sayfa": 37,
+     "boyutMB": 0.9
     }
    ]
   },
